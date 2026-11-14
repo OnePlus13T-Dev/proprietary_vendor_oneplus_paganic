@@ -4,7 +4,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),pagani)
+ifeq ($(TARGET_DEVICE),paganic)
 
 $(call add-radio-file-sha1-checked,radio/abl.img,3758f6bd58ab7f40585fd148fefc2e46d649329a)
 $(call add-radio-file-sha1-checked,radio/aop.img,2c50fadbdb4d295699d36f79491ed0f6541ae749)
